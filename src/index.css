@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 47% 6%;
+    --foreground: 192 28% 96%;
+
+    --card: 224 36% 10%;
+    --card-foreground: 192 28% 96%;
+
+    --popover: 225 37% 9%;
+    --popover-foreground: 192 28% 96%;
+
+    --primary: 187 94% 52%;
+    --primary-foreground: 225 53% 7%;
+
+    --secondary: 254 68% 62%;
+    --secondary-foreground: 192 28% 96%;
+
+    --muted: 222 24% 17%;
+    --muted-foreground: 209 22% 68%;
+
+    --accent: 222 89% 61%;
+    --accent-foreground: 192 28% 96%;
+
+    --destructive: 354 86% 60%;
+    --destructive-foreground: 192 28% 96%;
+
+    --success: 151 79% 50%;
+    --success-foreground: 225 53% 7%;
+    --warning: 44 96% 58%;
+    --warning-foreground: 225 53% 7%;
+    --high-risk: 354 86% 60%;
+    --medium-risk: 44 96% 58%;
+    --safe-risk: 151 79% 50%;
+
+    --border: 218 31% 22%;
+    --input: 219 32% 15%;
+    --ring: 187 94% 52%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 224 36% 8%;
+    --sidebar-foreground: 192 28% 96%;
+    --sidebar-primary: 187 94% 52%;
+    --sidebar-primary-foreground: 225 53% 7%;
+    --sidebar-accent: 222 24% 17%;
+    --sidebar-accent-foreground: 192 28% 96%;
+    --sidebar-border: 218 31% 22%;
+    --sidebar-ring: 187 94% 52%;
+
+    --gradient-app: radial-gradient(circle at 15% 10%, hsl(187 94% 52% / 0.22), transparent 28%), radial-gradient(circle at 82% 12%, hsl(254 68% 62% / 0.20), transparent 32%), linear-gradient(135deg, hsl(224 47% 6%), hsl(225 51% 8%) 48%, hsl(217 54% 10%));
+    --gradient-panel: linear-gradient(135deg, hsl(218 34% 16% / 0.82), hsl(224 36% 9% / 0.74));
+    --gradient-hero: linear-gradient(135deg, hsl(187 94% 52%), hsl(222 89% 61%) 48%, hsl(254 68% 62%));
+    --gradient-danger: linear-gradient(135deg, hsl(354 86% 60%), hsl(22 91% 58%));
+    --gradient-safe: linear-gradient(135deg, hsl(151 79% 50%), hsl(187 94% 52%));
+    --shadow-glow: 0 0 44px hsl(187 94% 52% / 0.22);
+    --shadow-panel: 0 24px 80px hsl(225 58% 3% / 0.48);
+    --glass-border: inset 0 1px 0 hsl(192 28% 96% / 0.08), 0 0 0 1px hsl(187 94% 52% / 0.10);
+  }
+
+  .dark {
+    --background: 224 47% 6%;
+    --foreground: 192 28% 96%;
+    --card: 224 36% 10%;
+    --card-foreground: 192 28% 96%;
+    --popover: 225 37% 9%;
+    --popover-foreground: 192 28% 96%;
+    --primary: 187 94% 52%;
+    --primary-foreground: 225 53% 7%;
+    --secondary: 254 68% 62%;
+    --secondary-foreground: 192 28% 96%;
+    --muted: 222 24% 17%;
+    --muted-foreground: 209 22% 68%;
+    --accent: 222 89% 61%;
+    --accent-foreground: 192 28% 96%;
+    --destructive: 354 86% 60%;
+    --destructive-foreground: 192 28% 96%;
+    --border: 218 31% 22%;
+    --input: 219 32% 15%;
+    --ring: 187 94% 52%;
+    --sidebar-background: 224 36% 8%;
+    --sidebar-foreground: 192 28% 96%;
+    --sidebar-primary: 187 94% 52%;
+    --sidebar-primary-foreground: 225 53% 7%;
+    --sidebar-accent: 222 24% 17%;
+    --sidebar-accent-foreground: 192 28% 96%;
+    --sidebar-border: 218 31% 22%;
+    --sidebar-ring: 187 94% 52%;
+  }
+
+  .theme-water {
+    --primary: 210 100% 50%;
+    --ring: 210 100% 50%;
+    --sidebar-primary: 210 100% 50%;
+    --sidebar-ring: 210 100% 50%;
+    --gradient-hero: linear-gradient(135deg, hsl(210 100% 50%), hsl(222 89% 61%) 48%, hsl(254 68% 62%));
+    --shadow-glow: 0 0 44px hsl(210 100% 50% / 0.22);
+    --glass-border: inset 0 1px 0 hsl(192 28% 96% / 0.08), 0 0 0 1px hsl(210 100% 50% / 0.10);
+  }
+
+  .theme-land {
+    --primary: 151 100% 40%;
+    --ring: 151 100% 40%;
+    --sidebar-primary: 151 100% 40%;
+    --sidebar-ring: 151 100% 40%;
+    --gradient-hero: linear-gradient(135deg, hsl(151 100% 40%), hsl(140 89% 41%) 48%, hsl(160 68% 42%));
+    --shadow-glow: 0 0 44px hsl(151 100% 40% / 0.22);
+    --glass-border: inset 0 1px 0 hsl(192 28% 96% / 0.08), 0 0 0 1px hsl(151 100% 40% / 0.10);
+  }
+
+  .theme-air {
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 10%;
+    --ring: 0 0% 100%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-ring: 0 0% 100%;
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 80%) 48%, hsl(0 0% 60%));
+    --shadow-glow: 0 0 44px hsl(0 0% 100% / 0.22);
+    --glass-border: inset 0 1px 0 hsl(192 28% 96% / 0.08), 0 0 0 1px hsl(0 0% 100% / 0.10);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background: var(--gradient-app);
+    min-height: 100vh;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: var(--gradient-panel);
+    box-shadow: var(--shadow-panel), var(--glass-border);
+    backdrop-filter: blur(22px);
+  }
+
+  .gradient-text {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .holo-grid {
+    background-image: linear-gradient(hsl(var(--primary) / 0.10) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--primary) / 0.10) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(circle at center, black, transparent 74%);
+  }
+}
+
+@layer utilities {
+  .text-risk-high { color: hsl(var(--high-risk)); }
+  .bg-risk-high\/10 { background-color: hsl(var(--high-risk) / 0.1); }
+  .border-risk-high\/35 { border-color: hsl(var(--high-risk) / 0.35); }
+
+  .text-risk-medium { color: hsl(var(--medium-risk)); }
+  .bg-risk-medium\/10 { background-color: hsl(var(--medium-risk) / 0.1); }
+  .border-risk-medium\/35 { border-color: hsl(var(--medium-risk) / 0.35); }
+
+  .text-risk-safe { color: hsl(var(--safe-risk)); }
+  .bg-risk-safe\/10 { background-color: hsl(var(--safe-risk) / 0.1); }
+  .border-risk-safe\/35 { border-color: hsl(var(--safe-risk) / 0.35); }
+}
+
